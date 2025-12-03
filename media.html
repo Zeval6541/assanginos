@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Media & Fonti – Julian Assange</title>
+  <meta name="description" content="Galleria immagini, documentari, interviste e documenti ufficiali su Julian Assange e WikiLeaks.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ASSANGE</div>
+    <nav class="nav-links" aria-label="Menu principale">
+      <a href="index.html">Home</a>
+      <a href="biografia.html">Biografia</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="legal.html">Vicende Legali</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contatti</a>
+    </nav>
+    <div class="kv">
+      <button class="theme-toggle" aria-label="Cambia tema">🌓</button>
+      <button class="hamburger" aria-label="Apri menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Media & Fonti</h1>
+
+    <section class="reveal" style="margin-top:18px">
+      <h2>Galleria</h2>
+      <div class="gallery">
+        <img src="assets/assange-profile.jpg" alt="Assange ritratto" loading="lazy" data-full="assets/assange-profile.jpg">
+        <img src="assets/collateral-murder.jpg" alt="Collateral Murder" loading="lazy" data-full="assets/collateral-murder.jpg">
+        <img src="assets/assange-interview.jpg" alt="Intervista" loading="lazy" data-full="assets/assange-interview.jpg">
+        <img src="assets/embassy-ecuador.jpg" alt="Ambasciata Ecuador" loading="lazy" data-full="assets/embassy-ecuador.jpg">
+        <img src="assets/extradition-protest.jpg" alt="Proteste" loading="lazy" data-full="assets/extradition-protest.jpg">
+        <img src="assets/assange-timeline.jpg" alt="Timeline image" loading="lazy" data-full="assets/assange-timeline.jpg">
+      </div>
+    </section>
+
+    <section class="reveal" style="margin-top:22px">
+      <h2>Documenti e link utili</h2>
+      <div class="card">
+        <p class="small muted">Collegamenti a documenti ufficiali, sentenze e articoli giornalistici.</p>
+        <ul class="small muted">
+          <li>Sentenza del tribunale UK — <a href="https://www.judiciary.uk/judgments/julian-assange-v-usa/" target="_blank" rel="noopener noreferrer">Decisioni High Court of Justice</a></li>
+          <li>Comunicati U.S. Department of Justice — <a href="https://www.justice.gov/opa/pr/wikileaks-founder-charged-superseding-indictment" target="_blank" rel="noopener noreferrer">Indictment 2020</a> | <a href="https://www.justice.gov/opa/pr/wikileaks-founder-charged-computer-hacking-conspiracy" target="_blank" rel="noopener noreferrer">Indictment 2019</a></li>
+          <li>Rassegna stampa: <a href="https://www.theguardian.com/media/julian-assange" target="_blank" rel="noopener noreferrer">The Guardian</a> | <a href="https://www.reuters.com/topic/julian-assange" target="_blank" rel="noopener noreferrer">Reuters</a> | <a href="https://www.nytimes.com/topic/person/julian-assange" target="_blank" rel="noopener noreferrer">New York Times</a></li>
+          <li>WikiLeaks — <a href="https://wikileaks.org/" target="_blank" rel="noopener noreferrer">Sito ufficiale</a></li>
+          <li>Amnesty International — <a href="https://www.amnesty.org/en/latest/news/2024/06/julian-assange-plea-deal/" target="_blank" rel="noopener noreferrer">Posizione su Assange</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-label="Galleria immagini">
+    <div class="modal__inner">
+      <button class="modal__close" aria-label="Chiudi">✕</button>
+      <button class="modal__nav prev" aria-label="Immagine precedente">‹</button>
+      <img class="modal__img" src="" alt="">
+      <button class="modal__nav next" aria-label="Immagine successiva">›</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container small muted"></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

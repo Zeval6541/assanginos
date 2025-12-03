@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Julian Assange — Libertà di informazione</title>
+  <meta name="description" content="Profilo, cronologia, documenti e approfondimenti su Julian Assange e WikiLeaks.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ASSANGE</div>
+
+    <nav class="nav-links" aria-label="Menu principale">
+      <a href="index.html">Home</a>
+      <a href="biografia.html">Biografia</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="legal.html">Vicende Legali</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contatti</a>
+    </nav>
+
+    <div class="kv">
+      <button class="theme-toggle" aria-label="Cambia tema">🌓</button>
+      <button class="hamburger" aria-label="Apri menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero" role="banner" aria-label="Hero">
+    <div class="hero__bg" style="background-image:url('assets/assange-hero.jpg')" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content container">
+      <div class="hero__card">
+        <h1>Julian Assange</h1>
+        <p class="small">Fondatore di WikiLeaks — giornalismo investigativo, trasparenza e controversie legali a livello internazionale.</p>
+        <p class="kv muted small">Aggiornamenti: vedi <a href="timeline.html">timeline</a> e <a href="legal.html">dossier legale</a>.</p>
+        <div style="margin-top:16px">
+          <a class="btn" href="biografia.html">Leggi la biografia</a>
+          <a class="btn" href="media.html" style="background:rgba(255,255,255,0.95);color:#0b1220;margin-left:10px;border:1px solid rgba(255,255,255,0.3)">Guarda media</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="reveal" style="margin-top:60px">
+      <h2>Perché è importante</h2>
+      <div class="grid grid-3" style="margin-top:16px">
+        <div class="card tilt">
+          <h3>Trasparenza</h3>
+          <p class="small muted">WikiLeaks ha reso pubblici documenti che mostrano pratiche governative non condivise con i cittadini.</p>
+        </div>
+        <div class="card tilt">
+          <h3>Giornalismo</h3>
+          <p class="small muted">Il caso ha ridefinito confini e rischi per il giornalismo investigativo internazionale.</p>
+        </div>
+        <div class="card tilt">
+          <h3>Diritti e sicurezza</h3>
+          <p class="small muted">Dibattiti su sicurezza nazionale, whistleblowing e protezioni legali per fonti e giornalisti.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="small muted">© <span id="year">2025</span> — Sito informativo. Contenuti a scopo didattico/informativo.</p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-label="Galleria immagini">
+    <div class="modal__inner">
+      <button class="modal__close" aria-label="Chiudi">✕</button>
+      <button class="modal__nav prev" aria-label="Immagine precedente">‹</button>
+      <img class="modal__img" src="" alt="">
+      <button class="modal__nav next" aria-label="Immagine successiva">›</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
